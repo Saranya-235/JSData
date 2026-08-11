@@ -1,0 +1,31 @@
+LOOPING QUESTIONS TASKS
+
+================Easy Questions=================
+1. Lucky Coupon:
+Coupons are numbered 100 to 200.
+A lucky coupon is one that is divisible by 7 but not divisible by 5.
+Count how many lucky coupons are there.
+
+2. Employee IDs: 
+Employee IDs are from 1001 to 1100.
+Valid IDs are those ending with 2 or 8.
+Count the number of valid employees.
+(Hint: % 10)
+
+3.Bus Tickets
+Ticket numbers are 1 to 500.
+Special tickets are divisible by 9.
+Find how many special tickets exist.
+
+============= SLightly Hard =======================
+1. Find Largest digit in a Number
+ex: 658347  --> 8 is the Largest Number
+
+2. Find The Smallest Even digit given in the number
+ex: 3546789   --> 4 is smallest even number
+
+3.Print product of Prime digits ... If  a number is not having any prime numbers print as Number is not having any prime numbers
+
+4.Among numbers 1–500, count numbers that are:
+      -> divisible by 5 
+      -> end with 0
